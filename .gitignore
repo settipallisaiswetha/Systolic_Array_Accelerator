@@ -1,0 +1,48 @@
+# Compiled binaries
+*.exe
+*.out
+*.o
+*.obj
+*.vvp
+*.dll
+
+# Simulation waveforms
+*.vcd
+*.fst
+*.vpd
+*.wlf
+
+# Python cache and environments
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Temporary files
+*.tmp
+*.bak
+*.log
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Environment variables
+.env
+.env.*
+
+# Generated results
+results/*
+
+# Preserve benchmark reports
+!results/*.csv
+
+# Preserve performance graphs
+!results/plots/
+results/plots/*
+!results/plots/*.png
+
+# Preserve synthesis summary
+!results/synthesis/
+results/synthesis/*
+!results/synthesis/summary.md
