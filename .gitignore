@@ -46,3 +46,5 @@ results/plots/*
 !results/synthesis/
 results/synthesis/*
 !results/synthesis/summary.md
+# VS Code settings
+.vscode/
